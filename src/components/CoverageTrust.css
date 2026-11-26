@@ -1,0 +1,139 @@
+.volter-coverage {
+  padding-block: 84px;
+  background-color: var(--bg-card);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.volter-coverage__grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.volter-coverage__info h2 {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+
+.volter-coverage__info h2 span {
+  color: var(--accent-blue);
+}
+
+.volter-coverage__lead {
+  font-size: 0.98rem;
+  color: var(--text-soft);
+  margin-bottom: 24px;
+  max-width: 560px;
+}
+
+.volter-coverage__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.volter-coverage__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.94rem;
+  color: var(--text-main);
+}
+
+.volter-coverage__check {
+  color: var(--accent-blue);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.volter-coverage__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--btn-blue, #0284c7);
+  color: var(--text-main, #ffffff);
+  border: 1px solid #38bdf8;
+  padding: 13px 26px;
+  border-radius: 999px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(14, 165, 233, 0.3);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.volter-coverage__cta:hover {
+  background-color: var(--accent-blue);
+  transform: translateY(-2px);
+}
+
+/* Columna derecha */
+.volter-coverage__cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.volter-trust-card {
+  background-color: var(--bg-dark);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  transition: border-color 0.22s ease;
+}
+
+.volter-trust-card:hover {
+  border-color: rgba(14, 165, 233, 0.55);
+}
+
+.volter-trust-card__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(14, 165, 233, 0.12);
+  border: 1px solid rgba(14, 165, 233, 0.28);
+  color: var(--accent-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.volter-trust-card h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.volter-trust-card p {
+  font-size: 0.88rem;
+  color: var(--text-soft);
+  line-height: 1.5;
+}
+
+/* Tablet y mobile */
+@media (max-width: 960px) {
+  .volter-coverage__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .volter-coverage {
+    padding-block: 60px;
+  }
+
+  .volter-trust-card {
+    padding: 16px;
+  }
+}

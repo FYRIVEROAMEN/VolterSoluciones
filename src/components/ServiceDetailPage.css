@@ -1,0 +1,184 @@
+.volter-service-page {
+  padding-block: 44px 72px;
+  background-color: var(--bg-dark);
+  min-height: 70vh;
+}
+
+.volter-service-page__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(15, 29, 48, 0.9);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 28px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.volter-service-page__back:hover {
+  border-color: var(--accent-blue);
+  transform: translateX(-2px);
+}
+
+.volter-service-page__hero {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.volter-service-page__info h1 {
+  font-size: clamp(2rem, 3.8vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.12;
+  margin-bottom: 6px;
+}
+
+.volter-service-page__subtitle {
+  color: var(--text-soft);
+  font-size: 0.98rem;
+  margin-bottom: 20px;
+}
+
+.volter-service-page__price-box {
+  background-color: var(--bg-card);
+  border: 1px solid rgba(14, 165, 233, 0.45);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.volter-service-page__price-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--accent-blue-hover);
+  font-weight: 700;
+}
+
+.volter-service-page__price {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.volter-service-page__price-box small {
+  font-size: 0.78rem;
+  color: var(--text-soft);
+}
+
+.volter-service-page__desc {
+  color: var(--text-soft);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.volter-service-page__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.volter-service-page__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.94rem;
+}
+
+.volter-service-page__check {
+  color: var(--accent-blue);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.volter-service-page__wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--btn-blue);
+  color: #ffffff;
+  padding: 13px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.94rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.volter-service-page__wa:hover {
+  background-color: var(--accent-blue);
+  transform: translateY(-2px);
+}
+
+.volter-service-page__media {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  max-height: 420px;
+}
+
+.volter-service-page__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.volter-service-page__switch {
+  margin-top: 44px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.volter-service-page__switch > span {
+  font-size: 0.86rem;
+  color: var(--text-soft);
+}
+
+.volter-service-page__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.volter-service-tab {
+  background: var(--bg-card);
+  color: var(--text-soft);
+  border: 1px solid var(--border-subtle);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.volter-service-tab:hover,
+.volter-service-tab.is-active {
+  color: #ffffff;
+  border-color: var(--accent-blue);
+}
+
+@media (max-width: 900px) {
+  .volter-service-page__hero {
+    grid-template-columns: 1fr;
+  }
+
+  .volter-service-page__media {
+    max-height: 260px;
+  }
+}

@@ -1,0 +1,149 @@
+.volter-steps {
+  padding-block: 84px;
+  background-color: var(--bg-dark);
+}
+
+.volter-section-head {
+  max-width: 620px;
+  margin-bottom: 42px;
+}
+
+.volter-section-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+  color: var(--accent-blue);
+  margin-bottom: 10px;
+}
+
+.volter-section-head h2 {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+
+.volter-section-bar {
+  display: block;
+  width: 44px;
+  height: 3px;
+  border-radius: 999px;
+  background-color: var(--accent-blue);
+  margin-bottom: 16px;
+}
+
+.volter-section-head p {
+  font-size: 0.98rem;
+  color: var(--text-soft);
+}
+
+/* Grilla de 4 columnas en escritorio */
+.volter-steps__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.volter-step-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.volter-step-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(14, 165, 233, 0.55);
+}
+
+.volter-step-card__top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.volter-step-card__num {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--accent-blue);
+  letter-spacing: -0.02em;
+}
+
+.volter-step-card__icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(14, 165, 233, 0.12);
+  border: 1px solid rgba(14, 165, 233, 0.28);
+  color: var(--accent-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.volter-step-card h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.volter-step-card p {
+  font-size: 0.88rem;
+  color: var(--text-soft);
+  line-height: 1.55;
+}
+
+/* Tablet: 2 columnas */
+@media (max-width: 1024px) {
+  .volter-steps__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile: grilla 2x2 compacta */
+@media (max-width: 600px) {
+  .volter-steps {
+    padding-block: 48px;
+  }
+
+  .volter-section-head {
+    margin-bottom: 24px;
+  }
+
+  .volter-steps__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .volter-step-card {
+    padding: 14px 12px;
+    gap: 8px;
+    border-radius: 12px;
+  }
+
+  .volter-step-card__num {
+    font-size: 1.15rem;
+  }
+
+  .volter-step-card__icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .volter-step-card h3 {
+    font-size: 0.9rem;
+    line-height: 1.2;
+  }
+
+  .volter-step-card p {
+    font-size: 0.76rem;
+    line-height: 1.35;
+  }
+}

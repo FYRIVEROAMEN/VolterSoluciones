@@ -1,0 +1,130 @@
+.volter-footer {
+  background-color: #050c16;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 64px;
+  padding-bottom: 28px;
+}
+
+.volter-footer__grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr 1.1fr 1fr;
+  gap: 36px;
+  padding-bottom: 44px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.volter-footer__desc {
+  margin-top: 14px;
+  font-size: 0.88rem;
+  color: var(--text-soft);
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.volter-footer__col h3 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 16px;
+}
+
+.volter-footer__col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.volter-footer__col ul a {
+  font-size: 0.88rem;
+  color: var(--text-soft);
+  transition: color 0.2s ease;
+}
+
+.volter-footer__col ul a:hover {
+  color: var(--accent-blue-hover);
+}
+
+.volter-footer__contact li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--text-soft);
+}
+
+.volter-footer__icon {
+  color: var(--accent-blue);
+  flex-shrink: 0;
+}
+
+.volter-footer__cta-col p {
+  font-size: 0.88rem;
+  color: var(--text-soft);
+  line-height: 1.55;
+  margin-bottom: 18px;
+}
+
+.volter-footer__wa-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--btn-blue);
+  color: var(--text-main);
+  padding: 11px 20px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.volter-footer__wa-btn:hover {
+  background-color: var(--accent-blue);
+  transform: translateY(-2px);
+}
+
+/* Línea inferior */
+.volter-footer__bottom {
+  padding-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.82rem;
+  color: var(--text-soft);
+}
+
+.volter-footer__private-link {
+  color: rgba(203, 213, 225, 0.55);
+  font-size: 0.78rem;
+  transition: color 0.2s ease;
+}
+
+.volter-footer__private-link:hover {
+  color: var(--accent-blue-hover);
+}
+
+/* Tablet */
+@media (max-width: 980px) {
+  .volter-footer__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .volter-footer {
+    padding-top: 48px;
+  }
+
+  .volter-footer__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-bottom: 32px;
+  }
+
+  .volter-footer__bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}

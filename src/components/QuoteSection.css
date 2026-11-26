@@ -1,0 +1,174 @@
+.volter-quote {
+  padding-block: 68px;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.volter-quote__head {
+  margin-bottom: 32px;
+}
+
+.volter-quote__head h2 {
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+  font-weight: 800;
+  color: #07111f;
+  margin-bottom: 8px;
+}
+
+.volter-quote__head h2 span {
+  color: #0284c7;
+}
+
+.volter-quote__head p {
+  color: #475569;
+  font-size: 0.98rem;
+  max-width: 640px;
+}
+
+.volter-quote__grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.volter-quote__channels {
+  background: linear-gradient(160deg, #0b192c 0%, #07111f 100%);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.volter-quote__channels h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.volter-quote__channels-sub {
+  color: #94a3b8;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.volter-quote__info-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.volter-quote__info-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.volter-quote__icon {
+  color: #38bdf8;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.volter-quote__info-list strong {
+  display: block;
+  font-size: 0.88rem;
+  color: #ffffff;
+}
+
+.volter-quote__info-list span {
+  font-size: 0.84rem;
+  color: #cbd5e1;
+}
+
+.volter-quote__form {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.volter-quote__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.volter-quote__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.volter-quote__field label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.volter-quote__field input,
+.volter-quote__field select,
+.volter-quote__field textarea {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 11px 13px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: #0f172a;
+  background-color: #ffffff;
+  transition: border-color 0.2s ease;
+}
+
+.volter-quote__field input:focus,
+.volter-quote__field select:focus,
+.volter-quote__field textarea:focus {
+  outline: none;
+  border-color: #0284c7;
+}
+
+.volter-quote__submit {
+  margin-top: 4px;
+  width: 100%;
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 20px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.volter-quote__submit:hover {
+  background-color: #0369a1;
+}
+
+.volter-quote__notice {
+  font-size: 0.82rem;
+  color: #0369a1;
+  font-weight: 500;
+}
+
+@media (max-width: 860px) {
+  .volter-quote__grid,
+  .volter-quote__row {
+    grid-template-columns: 1fr;
+  }
+
+  .volter-quote__channels,
+  .volter-quote__form {
+    padding: 20px;
+  }
+}

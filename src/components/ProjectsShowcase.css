@@ -1,0 +1,151 @@
+.volter-projects {
+  padding-block: 64px;
+  background-color: #07111f;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.volter-projects__head {
+  max-width: 680px;
+  margin-bottom: 32px;
+}
+
+.volter-projects__head h2 {
+  font-size: clamp(1.8rem, 3.4vw, 2.4rem);
+  font-weight: 800;
+  color: #ffffff;
+  margin-top: 6px;
+}
+
+.volter-projects__bar {
+  display: block;
+  width: 48px;
+  height: 3px;
+  border-radius: 999px;
+  background-color: #0ea5e9;
+  margin-block: 12px 14px;
+}
+
+.volter-projects__head p {
+  color: #94a3b8;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+.volter-projects__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.volter-project-card {
+  background: linear-gradient(180deg, rgba(15, 29, 48, 0.95) 0%, rgba(10, 20, 35, 0.95) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.volter-project-card:hover {
+  border-color: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+.volter-project-card__top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.volter-project-card__icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(14, 165, 233, 0.14);
+  color: #38bdf8;
+  flex-shrink: 0;
+}
+
+.volter-project-card__tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #38bdf8;
+}
+
+.volter-project-card h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.volter-project-card p {
+  font-size: 0.88rem;
+  color: #cbd5e1;
+  line-height: 1.55;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .volter-projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.volter-projects__brands {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.volter-projects__brand-group {
+  background: rgba(10, 20, 35, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.volter-projects__brand-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #38bdf8;
+  margin-bottom: 12px;
+}
+
+.volter-projects__brand-title h3 {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+.volter-projects__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.volter-projects__chip {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  background: rgba(14, 165, 233, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+
+@media (max-width: 900px) {
+  .volter-projects__brands {
+    grid-template-columns: 1fr;
+  }
+}

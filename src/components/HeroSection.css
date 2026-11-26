@@ -1,0 +1,158 @@
+.volter-hero {
+  position: relative;
+  min-height: auto;
+  background-size: cover;
+  background-position: center right;
+  display: flex;
+  align-items: stretch;
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
+
+/* Degradado oscuro a la izquierda para lectura clara y apertura a la foto a la derecha */
+.volter-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 17, 31, 0.94) 0%,
+    rgba(7, 17, 31, 0.72) 45%,
+    rgba(7, 17, 31, 0.18) 100%
+  );
+  z-index: 1;
+}
+
+.volter-hero__inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 28px;
+}
+
+.volter-hero__copy {
+  max-width: 640px;
+  margin-top: 12px;
+}
+
+.volter-hero__eyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--text-soft);
+  margin-bottom: 14px;
+}
+
+.volter-hero__copy h1 {
+  font-size: clamp(2.35rem, 4.6vw, 3.85rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 18px;
+}
+
+.volter-hero__copy h1 span {
+  color: var(--accent-blue);
+}
+
+.volter-hero__bar {
+  display: block;
+  width: 48px;
+  height: 4px;
+  border-radius: 999px;
+  background-color: var(--accent-blue);
+  margin-bottom: 20px;
+}
+
+.volter-hero__subtitle {
+  font-size: 1.02rem;
+  color: var(--text-soft);
+  max-width: 540px;
+  margin-bottom: 26px;
+}
+
+.volter-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.volter-btn-primary {
+  background-color: #0284c7;
+  color: #ffffff;
+  border: 1px solid #38bdf8;
+  padding: 13px 26px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(14, 165, 233, 0.35);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.volter-btn-primary:hover {
+  background-color: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+.volter-btn-ghost {
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(7, 17, 31, 0.75);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.volter-btn-ghost:hover {
+  border-color: #38bdf8;
+  background: rgba(14, 165, 233, 0.2);
+}
+
+.volter-hero__cards {
+  margin-top: 4px;
+}
+
+/* Ajustes mobile */
+@media (max-width: 768px) {
+  .volter-hero {
+    min-height: auto;
+    padding-top: 16px;
+    padding-bottom: 32px;
+    background-position: 75% center;
+  }
+
+  .volter-hero__overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(7, 17, 31, 0.88) 0%,
+      rgba(7, 17, 31, 0.94) 65%,
+      rgba(7, 17, 31, 0.98) 100%
+    );
+  }
+
+  .volter-hero__copy {
+    margin-top: 4px;
+  }
+
+  .volter-hero__eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 2px;
+  }
+
+  .volter-hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .volter-btn-primary,
+  .volter-btn-ghost {
+    text-align: center;
+  }
+}
