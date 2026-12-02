@@ -19,16 +19,16 @@
 .volter-brand {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   text-decoration: none;
   flex-shrink: 0;
 }
 
-.volter-brand__v {
-  font-size: 2.2rem;
-  font-weight: 800;
-  line-height: 0.9;
-  color: var(--accent-blue, #0ea5e9);
+.volter-brand__logo {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  display: block;
 }
 
 .volter-brand__text {

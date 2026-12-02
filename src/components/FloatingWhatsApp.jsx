@@ -2,7 +2,7 @@ import { MessageCircle } from 'lucide-react';
 import './FloatingWhatsApp.css';
 
 export default function FloatingWhatsApp({
-  phone = '5491100000000',
+  phone = '5493513717056',
   message = 'Hola Kevin, quiero consultar por un servicio de Volter Soluciones.',
 }) {
   const href = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;

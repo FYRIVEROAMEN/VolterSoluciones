@@ -172,3 +172,38 @@
     padding: 20px;
   }
 }
+
+.volter-quote__submit {
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, opacity 0.2s ease;
+}
+
+.volter-quote__submit:hover:not(:disabled) {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.volter-quote__submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.volter-quote__notice--success {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background-color: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #065f46;
+  font-weight: 600;
+}
+
+.volter-quote__notice--error {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background-color: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #991b1b;
+  font-weight: 600;
+}

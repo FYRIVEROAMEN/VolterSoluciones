@@ -13,6 +13,41 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+/* Logo del footer */
+.volter-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.volter-logo__img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  display: block;
+}
+
+.volter-logo__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.volter-logo__text strong {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1.05;
+  color: #ffffff;
+}
+
+.volter-logo__text small {
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--accent-blue, #0ea5e9);
+}
+
 .volter-footer__desc {
   margin-top: 14px;
   font-size: 0.88rem;
@@ -38,6 +73,7 @@
 .volter-footer__col ul a {
   font-size: 0.88rem;
   color: var(--text-soft);
+  text-decoration: none;
   transition: color 0.2s ease;
 }
 
@@ -75,6 +111,7 @@
   border-radius: 999px;
   font-size: 0.88rem;
   font-weight: 600;
+  text-decoration: none;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
@@ -97,6 +134,7 @@
 .volter-footer__private-link {
   color: rgba(203, 213, 225, 0.55);
   font-size: 0.78rem;
+  text-decoration: none;
   transition: color 0.2s ease;
 }
 

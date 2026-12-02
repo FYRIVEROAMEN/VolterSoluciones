@@ -24,7 +24,11 @@ export default function Navbar({ onNavigate }) {
             go('/');
           }}
         >
-          <span className="volter-brand__v">V</span>
+          <img
+            src="/favicon-volter.png"
+            alt="Volter Soluciones"
+            className="volter-brand__logo"
+          />
           <span className="volter-brand__text">
             <strong>VOLTER</strong>
             <small>SOLUCIONES</small>
@@ -97,7 +101,7 @@ export default function Navbar({ onNavigate }) {
 
         <div className="volter-navbar__right">
           <a
-            href="https://wa.me/5491100000000"
+            href="https://wa.me/5493513717056"
             target="_blank"
             rel="noreferrer"
             className="volter-nav-wa"

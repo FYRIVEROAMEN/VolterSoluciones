@@ -1,12 +1,26 @@
+import { useEffect } from 'react';
 import { ArrowLeft, CheckCircle2, MessageCircle } from 'lucide-react';
 import { servicesData } from '../data/volterData';
 import './ServiceDetailPage.css';
 
 export default function ServiceDetailPage({ service, onNavigate }) {
+  useEffect(() => {
+    if (!service?.title) return;
+    const prevTitle = document.title;
+    document.title = `${service.title} en Córdoba | Volter Soluciones`;
+
+    return () => {
+      document.title = prevTitle;
+    };
+  }, [service]);
+
   if (!service) return null;
 
-  const waHref = `https://wa.me/5491100000000?text=${encodeURIComponent(service.whatsappText)}`;
-
+  const waMessage =
+  service.whatsappText ||
+  `Hola, quiero consultar por ${service.title} en Volter Soluciones.`;
+const waHref = `https://wa.me/5493513717056?text=${encodeURIComponent(waMessage)}`;
+const items = Array.isArray(service.includes) ? service.includes : [];
   return (
     <section className="volter-service-page">
       <div className="container">
@@ -31,10 +45,12 @@ export default function ServiceDetailPage({ service, onNavigate }) {
               <small>*Valor de referencia sujeto a relevamiento y alcance del trabajo.</small>
             </div>
 
-            <p className="volter-service-page__desc">{service.summary}</p>
+            <p className="volter-service-page__desc">
+              {service.summary || service.details || ''}
+            </p>
 
             <ul className="volter-service-page__list">
-              {service.includes.map((item, idx) => (
+              {items.map((item, idx) => (
                 <li key={idx}>
                   <CheckCircle2 size={18} className="volter-service-page__check" />
                   <span>{item}</span>
@@ -60,7 +76,6 @@ export default function ServiceDetailPage({ service, onNavigate }) {
           </div>
         </div>
 
-        {/* Cambio rápido entre los 4 servicios */}
         <div className="volter-service-page__switch">
           <span>Otros servicios:</span>
           <div className="volter-service-page__tabs">

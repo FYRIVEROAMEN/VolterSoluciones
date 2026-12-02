@@ -9,10 +9,10 @@ const iconMap = {
 };
 
 const defaultPaths = {
-  electricidad: '/instalaciones-electricas',
-  climatizacion: '/aire-acondicionado',
-  industriales: '/servicios-industriales',
-  certificaciones: '/certificaciones',
+  electricidad: '/servicios/electricidad',
+  climatizacion: '/servicios/climatizacion',
+  industriales: '/servicios/industriales',
+  certificaciones: '/servicios/certificaciones',
 };
 
 export default function ServiceCards({ services = [], onSelectService }) {
@@ -42,7 +42,6 @@ export default function ServiceCards({ services = [], onSelectService }) {
             className="volter-service-card"
             onClick={(e) => handleCardClick(e, targetPath)}
           >
-            {/* Foto de fondo visible con viñeta oscura suave */}
             <div
               className="volter-service-card__bg"
               style={{ backgroundImage: `url(${service.image})` }}
